@@ -106,7 +106,7 @@ function postUser(e) {
   fetch(BASE_URL, {
     method: "POST",
     body: JSON.stringify({
-      name: "Jahon",
+      name: "Jahon wwwwwwwwwwwwwww",
       username: "Nima gaplare",
       email: "Karley_Dach@jasper.info",
       phone: "1-477-935-8478 x6430",
@@ -137,3 +137,14 @@ getBtn.addEventListener("click", getUser);
 postBtn.addEventListener("click", postUser);
 
 putBtn.addEventListener("click", putUser);
+
+// console.log(myVar);
+// let myVar = 5;
+
+function add(a, b) {
+  return a + b;
+}
+
+let divCreate = document.createElement("mark");
+divCreate.innerHTML = add(3, 57);
+document.body.append(divCreate);
